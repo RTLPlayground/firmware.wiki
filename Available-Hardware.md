@@ -20,4 +20,5 @@ SPF Modules
 | user     | manufacturer | device | type |
 | -------- | --------- | ------------- | ---- |
 | mintsoft | Ubiquiti | UACC-CM-RJ45-MG | SFP+ 10GBE Copper
+| mintsoft | LIANGUO | 10G-T30-CSC | SFP+ 10GBE Copper
 

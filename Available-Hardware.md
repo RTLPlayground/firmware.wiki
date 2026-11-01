@@ -24,6 +24,7 @@ SPF Modules
 | mintsoft | Ubiquiti | UACC-CM-RJ45-MG | SFP+ 10GBE Copper
 | mintsoft | LIANGUO | 10G-T30-CSC | SFP+ 10GBE Copper
 | logicog | ZOERAX | SFP-10GA-T | SFP+ 10GBE N-Base10 30m Copper
+| logicog | ZOERAX | SFP-10G-SM1310 | SFP+ 10G 10G 1310nm 10km MM-Fiber
 | logicog | OEM | SFP-10G-BX20-D/U | SFP+ 10GBE 1440/1270nm 20km BX SM-Fiber
 | logicog | OEM | SFP-GE-BX-SC | SFP 1550/1310nm 3km SC SM-Fiber
 | logicog | OEM | SFP-GE-BX-SC | SFP 1550/1310nm 3km SC SM-Fiber

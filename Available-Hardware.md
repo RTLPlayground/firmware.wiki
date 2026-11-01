@@ -1,6 +1,7 @@
 
 Available Test Hardware
 =======================
+For interoperability testing etc, the following devices are available if required.
 
 Switches
 ========

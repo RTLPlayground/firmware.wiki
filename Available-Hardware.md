@@ -32,4 +32,6 @@ SFP Modules
 | logicog | DeLOCK | 86186 | SFP 850nm 1GBit MM-Fiber
 | logicog | ATS | SFP-10G-SR | SFP+ 850nm 1GBit 300m MM-Fiber
 | logicog | ATS | SFP-10G-BX | SFP+ 1330/1270nm LC 10km SM-Fiber
+| feelfree69 | ATS | SFP-H100-CU1M |10G SFP+ Passice Copper Cable (DAC) 
+| feelfree69 | ATS | SFP-2.5G-RJ45-Copper-100M |SFP+ Module with 2.5G Copper PHY
 

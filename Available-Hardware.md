@@ -16,7 +16,7 @@ Switches
 | mintsoft | Horaco | ZX310S-4T2XT | Factory |
 | mintsoft | HP/Aruba | 2530-48G | Factory |
 
-SPF Modules
+SFP Modules
 ===========
 
 | user     | manufacturer | device | type |

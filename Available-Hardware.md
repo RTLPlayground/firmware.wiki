@@ -15,6 +15,14 @@ Switches
 | mintsoft | Horaco | ZX310S-4T2XH | Factory |
 | mintsoft | Horaco | ZX310S-4T2XT | Factory |
 | mintsoft | HP/Aruba | 2530-48G | Factory |
+| DrDoof | Horaco | HC-SWTGW218AS | RTLPlayground |
+| DrDoof | OEM | S1108XGT-SL (8x 10G RJ45) | Factory |
+| DrDoof | OEM | RTL-8XGT (8x 10G RJ45) | Factory |
+| DrDoof | Cisco | SG300-10 | 1.4.11.5 |
+| DrDoof | Cisco | SG300-10P | 1.4.11.5 |
+| DrDoof | TP-Link | TL-SG108PE v5 | Factory |
+| DrDoof | Sodola | SL-SWTG80NC-D (RTL9303) | Factory |
+| DrDoof | Horaco | ZX530S-8S (RTL9303) | OpenWrt |
 
 SFP Modules
 ===========
@@ -34,4 +42,5 @@ SFP Modules
 | logicog | ATS | SFP-10G-BX | SFP+ 1330/1270nm LC 10km SM-Fiber
 | feelfree69 | ATS | SFP-H100-CU1M |10G SFP+ Passive Copper Cable (DAC) 
 | feelfree69 | ATS | SFP-2.5G-RJ45-Copper-100M |SFP+ Module with 2.5G Copper PHY
+| DrDoof | Finisar | FCBG110SD1C03-1RA | SFP+ 10GBE
 

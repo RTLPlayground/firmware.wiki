@@ -15,6 +15,7 @@ Switches
 | mintsoft | Horaco | ZX310S-4T2XH | Factory |
 | mintsoft | Horaco | ZX310S-4T2XT | Factory |
 | mintsoft | HP/Aruba | 2530-48G | Factory |
+| mintsoft | Mikrotik | CSS106-5G-1S | Factory | 
 | DrDoof | Horaco | HC-SWTGW218AS | RTLPlayground |
 | DrDoof | OEM | S1108XGT-SL (8x 10G RJ45) | Factory |
 | DrDoof | OEM | RTL-8XGT (8x 10G RJ45) | Factory |

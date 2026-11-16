@@ -8,7 +8,7 @@ Switches
 
 | user     | manufacturer | device    | firmware |
 | -------- | ------------ |-----------| -------- |
-| mintsoft | HiSource | HI_K0801WS | RTLPlayground |
+| mintsoft | HiSource | Hi-K0801WS | RTLPlayground |
 | mintsoft | TP-Link | TL-SG608E | Factory |
 | mintsoft | Dell/Force 10 | N4032 | v6.5.4.23 |
 | mintsoft | Dell | PowerConnect 5324 | Factory |
@@ -24,6 +24,9 @@ Switches
 | DrDoof | TP-Link | TL-SG108PE v5 | Factory |
 | DrDoof | Sodola | SL-SWTG80NC-D (RTL9303) | Factory |
 | DrDoof | Horaco | ZX530S-8S (RTL9303) | OpenWrt |
+| gnacho | Keeplink | KP-9000-9XHML-X V3.1 (x2) | RTLPlayground |
+| gnacho | - | 5-port unmanaged | Factory |
+
 
 SFP Modules
 ===========

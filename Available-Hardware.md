@@ -9,6 +9,7 @@ Switches
 | user     | manufacturer | device    | firmware |
 | -------- | ------------ |-----------| -------- |
 | mintsoft | HiSource | Hi-K0801WS | RTLPlayground |
+| mintsoft | HiSource | Hi-K0402WS | RTLPlayground |
 | mintsoft | TP-Link | TL-SG608E | Factory |
 | mintsoft | Dell/Force 10 | N4032 | v6.5.4.23 |
 | mintsoft | Dell | PowerConnect 5324 | Factory |

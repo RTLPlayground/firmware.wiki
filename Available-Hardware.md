@@ -27,7 +27,11 @@ Switches
 | DrDoof | Horaco | ZX530S-8S (RTL9303) | OpenWrt |
 | gnacho | Keeplink | KP-9000-9XHML-X V3.1 (x2) | RTLPlayground |
 | gnacho | - | 5-port unmanaged | Factory |
-
+| vDorst | - | [8x1SFP](https://github.com/RTLPlayground/firmware/blob/main/doc/devices/2M-PCB23-V3.1.md) | RTLPlayground | 
+| vDorst | - | [4x2SFP](https://github.com/RTLPlayground/firmware/blob/main/doc/devices/PCB-SWTG024AS-V2.0-17452.md) | RTLPlayground | 
+| vDorst | - | [4x2SFP](https://github.com/RTLPlayground/firmware/blob/main/doc/devices/HG0402XG_V1.1.md) | RTLPlayground | 
+| vDorst | - | [4x2SFP](https://github.com/RTLPlayground/firmware/blob/main/doc/devices/PCB-SWTG024AS-A-V2.0.1_19650.md) | RTLPlayground |  
+| vDorst | - | [5x1SFP](https://github.com/RTLPlayground/firmware/blob/main/doc/devices/PCB-SWTG024AS-A-V2.0.1_19650.md) | RTLPlayground | 
 
 SFP Modules
 ===========
